@@ -1,0 +1,37 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>This is all employees data</h1>
+
+<h3>Total no. of employees - {{all_data.count}}</h3>
+
+    <table border="1" class="table table-dark table-striped-columns">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Position</th>
+                <th>Department</th>
+                <th>Salary</th>
+                <th>City</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for i in all_data %}
+            <tr>
+                <td>{{i.id}}</td>
+                <td>{{i.ename}}</td>
+                <td>{{i.email}}</td>
+                <td>{{i.position}}</td>
+                <td>{{i.department}}</td>
+                <td>{{i.salary}}</td>
+                <td>{{i.city}}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% endblock %}
+
+
